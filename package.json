@@ -1,0 +1,16 @@
+{
+  "name": "resend-cli-skills",
+  "private": true,
+  "description": "Agent Skills for working with the Resend CLI to script and automate Resend workflows.",
+  "version": "0.1.0",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Shubhdeep12/resend-cli-skills.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Shubhdeep12/resend-cli-skills/issues"
+  },
+  "homepage": "https://github.com/Shubhdeep12/resend-cli-skills#readme"
+}
+
